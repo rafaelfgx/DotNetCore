@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <PackageProjectUrl>https://github.com/rafaelfgx/DotNetCore/tree/main/source/Extensions</PackageProjectUrl>
+        <PackageTags>Extension, Extensions, Assembly, Byte, Claim, ClaimsPrincipal, DateTime, DirectoryInfo, Enum, Object, Queryable, Stream, String</PackageTags>
+    </PropertyGroup>
+</Project>

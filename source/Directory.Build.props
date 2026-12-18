@@ -1,0 +1,24 @@
+<Project>
+    <PropertyGroup>
+        <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'">true</ContinuousIntegrationBuild>
+        <Description>$(MSBuildProjectName)</Description>
+        <EmbedUntrackedSources>true</EmbedUntrackedSources>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <IncludeSymbols>true</IncludeSymbols>
+        <LangVersion>latest</LangVersion>
+        <NeutralLanguage>en</NeutralLanguage>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageReadmeFile>readme.md</PackageReadmeFile>
+        <PublishRepositoryUrl>true</PublishRepositoryUrl>
+        <RepositoryType>git</RepositoryType>
+        <RepositoryUrl>https://github.com/rafaelfgx/DotNetCore</RepositoryUrl>
+        <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+        <TargetFramework>net11.0</TargetFramework>
+        <Title>$(MSBuildProjectName)</Title>
+        <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+        <Version>22.1.0</Version>
+    </PropertyGroup>
+    <ItemGroup>
+        <None Include="readme.md" Pack="true" PackagePath="." />
+    </ItemGroup>
+</Project>
